@@ -2,8 +2,11 @@
 
 A responsive food catalog application built using **React Native and Expo**, designed to work across Android, iOS and Web.
 
-\<p align="left">   \<a href="[https://snack.expo.dev/@b-tejaswini/d7f5aa](https://snack.expo.dev/@b-tejaswini/d7f5aa)">     \<img src="[https://img.shields.io/badge/🚀\_Live_Demo-8055E8?style=for-the-badge](https://img.shields.io/badge/🚀_Live_Demo-8055E8?style=for-the-badge)" alt="Live Demo"/>   \</a>   \<img src="[https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" alt="React Native"/>   \<img src="[https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=for-the-badge\&logo=expo\&logoColor=white)" alt="Expo"/>   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript"/> \</p>
+[![Live Demo](https://img.shields.io/badge/🚀_Live_Demo-8055E8?style=for-the-badge)](https://snack.expo.dev/@b-tejaswini/d7f5aa)
 
+![React Native](https://img.shields.io/badge/React_Native-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ---
 
 ## 🌟 Project Overview
